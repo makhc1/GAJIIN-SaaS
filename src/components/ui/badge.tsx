@@ -31,6 +31,7 @@ export function Badge({
 /** Pemetaan status → tone badge, konsisten di seluruh halaman. */
 const STATUS_TONES: Record<string, BadgeTone> = {
   Diverifikasi: "success",
+  "Diverifikasi HITL": "success",
   Dibayar: "success",
   "Dibayar & Terkunci": "success",
   "Siap Bayar": "success",

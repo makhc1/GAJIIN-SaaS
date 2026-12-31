@@ -8,9 +8,9 @@ import { Menu, Settings } from "lucide-react";
 import { NAV_ITEMS } from "@/lib/data";
 
 const DESKTOP_ACTIVE =
-  "px-gutter-md py-gutter-sm rounded-full bg-navy text-light-on-primary shadow-[0_4px_14px_rgba(37,99,235,0.22)] font-label text-label-lg transition-colors duration-state-change";
+  "px-gutter-md py-gutter-sm rounded-full bg-navy text-light-on-primary shadow-[0_4px_14px_rgba(37,99,235,0.22)] font-label text-label-lg whitespace-nowrap transition-colors duration-state-change";
 const DESKTOP_INACTIVE =
-  "px-gutter-md py-gutter-sm rounded-full text-light-on-surface-variant hover:bg-surface/80 hover:text-text font-label text-label-lg transition-colors duration-state-change";
+  "px-gutter-md py-gutter-sm rounded-full text-light-on-surface-variant hover:bg-surface/80 hover:text-text font-label text-label-lg whitespace-nowrap transition-colors duration-state-change";
 const MOBILE_ACTIVE =
   "px-gutter-md py-gutter-sm rounded-full bg-navy text-light-on-primary text-center font-label text-label-lg";
 const MOBILE_INACTIVE =
